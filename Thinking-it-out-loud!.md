@@ -1,0 +1,13 @@
+- Server side application
+- Self-hostable
+- Read emails by getting grants via Oauth2
+    - Will need documentation for self-hosters on how to do the same
+- Filter emails
+    - What is the best way of recognizing patterns?
+- Open PDF
+    - Handle password protected pdfs
+- Read the bill amount
+    - What is the best way to handle reading from pdfs?
+- Read the due date
+- Create notification
+- Send notification to user
